@@ -1,0 +1,56 @@
+i<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VOICE DUEL COMPLETED</title>
+
+<link rel="stylesheet" href="finish.css">
+
+</head>
+<body>
+
+<div class="finishBox">
+
+<h1>🏆 CONGRATULATIONS 🏆</h1>
+
+<h2>ENGLISH DUEL COMPLETED</h2>
+
+<p>
+You have successfully completed all challenges.
+</p>
+
+<p>
+Thank you for participating in ENGLISH DUEL.
+</p>
+
+<button onclick="restartGame()">
+🔄 PLAY AGAIN
+</button>
+
+</div>
+
+<script>
+
+let xp =
+localStorage.getItem("classXP") || 0;
+
+document.getElementById(
+"finalXP"
+).innerHTML = xp;
+
+function restartGame(){
+
+localStorage.clear();
+
+window.location.href =
+"../part 1/index.html";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEVEL 4 SLIDE 2</title>
+
+<link rel="stylesheet" href="part11.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎯 AIRPORT </h1>
+
+<div class="topBox">
+
+<div class="monsterBox">
+
+<img
+id="monster"
+src="../assets/fotosoal/bandara2.jpeg"
+alt="Monster">
+
+</div>
+
+<div class="questionBox">
+
+<h2 id="studentName">
+</h2>
+
+<div id="questionText">
+    <p>Officer: Good morning! Where are you flying to today?</p>
+    <p>Passenger: Good morning! I'm flying to London.</p>
+    <p>Officer: Great! May I see your passport and ticket please?</p>
+    <p>Passenger: Sure, here you go!</p>
+    <p>Officer: Thank you. Do you have any luggage?</p>
+    <p>Passenger: Yes, one suitcase.</p>
+    <p>Officer: Please put it on the scale. It's 20kg, that's perfect! Window or aisle seat?</p>
+    <p>Passenger: Window seat please!</p>
+    <p>Officer: Here is your boarding pass. Your flight is at 4.00 PM, Gate 5.</p>
+    <p>Passenger: Thank you! How do I get there?</p>
+    <p>Officer: Go straight and turn left after security. About 10 minutes walk.</p>
+    <p>Passenger: Got it! Thank you so much!</p>
+    <p>Officer: You're welcome! Have a great flight to London!</p>
+    <p>Passenger: Thank you! I can't wait!</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="speechResult"></div>
+
+<div class="bottom">
+
+<div id="feedback">
+
+Waiting...
+
+</div>
+<button onclick="correctAnswerPart11()">
+    ✅ Jawaban Benar
+    </button>
+    
+    <button onclick="wrongAnswerPart11()">
+    ❌ Jawaban Salah
+    </button>
+
+    <audio id="correctSound" src="../assets/audio/benar5.2.mp3"></audio>
+
+<audio id="wrongSound" src="../assets/audio/salah5.2.mp3"></audio>
+
+</div>
+
+<h2>
+
+⭐ XP :
+
+<span id="classXP">
+
+0
+
+</span>
+
+</h2>
+
+</div>
+<button
+id="nextLevelBtn"
+onclick="nextLevelPart12()">
+
+🚀 NEXT LEVEL
+
+</button>
+
+<script src="../assets/java.js"></script>
+
+</body>
+
+</html>

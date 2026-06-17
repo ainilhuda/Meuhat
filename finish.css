@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    }
+    
+    body{
+    
+    height:100vh;
+    
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+    background:
+    linear-gradient(
+    135deg,
+    #111,
+    #222,
+    #111
+    );
+    
+    color:white;
+    
+    }
+    
+    .finishBox{
+    
+    text-align:center;
+    
+    padding:50px;
+    
+    background:#1b1b1b;
+    
+    border-radius:25px;
+    
+    border:2px solid #444;
+    
+    width:700px;
+    
+    box-shadow:
+    0 0 30px rgba(255,215,0,.2);
+    
+    }
+    
+    h1{
+    
+    font-size:60px;
+    
+    color:gold;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    h2{
+    
+    font-size:35px;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    p{
+    
+    font-size:22px;
+    
+    margin:10px 0;
+    
+    }
+    
+    h3{
+    
+    font-size:32px;
+    
+    margin-top:30px;
+    
+    color:#ffd54f;
+    
+    }
+    
+    button{
+    
+    margin-top:30px;
+    
+    padding:15px 35px;
+    
+    font-size:22px;
+    
+    font-weight:bold;
+    
+    border:none;
+    
+    border-radius:15px;
+    
+    cursor:pointer;
+    
+    background:
+    linear-gradient(
+    45deg,
+    #00c853,
+    #64dd17
+    );
+    
+    color:white;
+    
+    transition:.3s;
+    
+    }
+    
+    button:hover{
+    
+    transform:scale(1.05);
+    
+    }

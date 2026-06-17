@@ -1,0 +1,342 @@
+body{
+
+    margin:0;
+    
+    padding:30px;
+    
+    background:
+    linear-gradient(
+    180deg,
+    #020617,
+    #0f172a,
+    #020617
+    );
+    
+    color:white;
+    
+    font-family:Segoe UI,sans-serif;
+    
+    text-align:center;
+    
+    min-height:100vh;
+    
+    }
+    
+    h1{
+    
+    font-size:55px;
+    
+    margin-bottom:25px;
+    
+    text-shadow:
+    0 0 10px cyan,
+    0 0 25px cyan;
+    
+    }
+    
+    .card{
+    
+    background:
+    rgba(30,41,59,0.9);
+    
+    border:2px solid #38bdf8;
+    
+    box-shadow:
+    0 0 20px rgba(56,189,248,0.4);
+    
+    padding:25px;
+    
+    margin:20px auto;
+    
+    border-radius:25px;
+    
+    width:90%;
+    
+    max-width:850px;
+    
+    transition:.3s;
+    
+    }
+    
+    .card:hover{
+    
+    transform:translateY(-5px);
+    
+    }
+    
+    button{
+    
+    padding:15px 25px;
+    
+    margin:10px;
+    
+    border:none;
+    
+    border-radius:15px;
+    
+    cursor:pointer;
+    
+    font-size:18px;
+    
+    font-weight:bold;
+    
+    background:
+    linear-gradient(
+    45deg,
+    #06b6d4,
+    #3b82f6
+    );
+    
+    color:white;
+    
+    transition:.3s;
+    
+    }
+    
+    button:hover{
+    
+    transform:scale(1.08);
+    
+    box-shadow:
+    0 0 15px cyan;
+    
+    }
+    
+    #monster{
+
+width:400px;
+
+height:auto;
+
+border-radius:20px;
+
+animation:floatMonster 2s infinite;
+
+filter:drop-shadow(0 0 25px red);
+
+display:block;
+
+margin:auto;
+
+}
+    
+    @keyframes floatMonster{
+    
+    0%{
+    transform:translateY(0);
+    }
+    
+    50%{
+    transform:translateY(-20px);
+    }
+    
+    100%{
+    transform:translateY(0);
+    }
+    
+    }
+    
+    .hpBar{
+    
+    width:100%;
+    
+    height:35px;
+    
+    background:#111827;
+    
+    border-radius:30px;
+    
+    overflow:hidden;
+    
+    border:2px solid white;
+    
+    }
+    
+    #monsterHP{
+    
+    width:100%;
+    
+    height:100%;
+    
+    background:
+    linear-gradient(
+    90deg,
+    #ef4444,
+    #dc2626
+    );
+    
+    transition:.6s;
+    
+    }
+    
+    #hpText{
+    
+    font-size:25px;
+    
+    font-weight:bold;
+    
+    color:#ff6666;
+    
+    }
+    
+    #studentName{
+    
+    font-size:45px;
+    
+    color:gold;
+    
+    text-shadow:
+    0 0 10px gold;
+    
+    animation:
+    pulseName 1.5s infinite;
+    
+    }
+    
+    @keyframes pulseName{
+    
+    0%{
+    transform:scale(1);
+    }
+    
+    50%{
+    transform:scale(1.08);
+    }
+    
+    100%{
+    transform:scale(1);
+    }
+    
+    }
+    
+    #questionText{
+    
+    font-size:30px;
+    
+    font-weight:bold;
+    
+    color:#a5f3fc;
+    
+    }
+    
+    #speechResult{
+    
+    background:white;
+    
+    color:black;
+    
+    padding:20px;
+    
+    border-radius:15px;
+    
+    margin-top:15px;
+    
+    font-size:22px;
+    
+    font-weight:bold;
+    
+    min-height:60px;
+    
+    }
+    
+    #voiceStatus{
+    
+    font-size:20px;
+    
+    font-weight:bold;
+    
+    color:gold;
+    
+    }
+    
+    #feedback{
+    
+    font-size:28px;
+    
+    font-weight:bold;
+    
+    color:#00ff88;
+    
+    }
+    
+    #classXP{
+    
+    font-size:70px;
+    
+    color:#22c55e;
+    
+    text-shadow:
+    0 0 20px #22c55e;
+    
+    }
+    
+    #nextLevelBtn{
+    
+    display:none;
+    
+    padding:18px 35px;
+    
+    font-size:24px;
+    
+    font-weight:bold;
+    
+    background:
+    linear-gradient(
+    45deg,
+    #22c55e,
+    #16a34a
+    );
+    
+    animation:
+    pulseLevel 1.5s infinite;
+    
+    }
+    
+    @keyframes pulseLevel{
+    
+    0%{
+    transform:scale(1);
+    }
+    
+    50%{
+    transform:scale(1.08);
+    }
+    
+    100%{
+    transform:scale(1);
+    }
+    
+    }
+    #popup{
+
+        position:fixed;
+        
+        top:50%;
+        
+        left:50%;
+        
+        transform:translate(-50%,-50%) scale(0);
+        
+        font-size:80px;
+        
+        font-weight:bold;
+        
+        padding:40px;
+        
+        background:white;
+        
+        border-radius:30px;
+        
+        z-index:999;
+        
+        transition:.4s;
+        
+        box-shadow:0 0 40px cyan;
+        
+        }
+        
+        .showPopup{
+        
+        transform:translate(-50%,-50%) scale(1);
+        
+        }

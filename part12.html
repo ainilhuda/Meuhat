@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>LEVEL 6 SLIDE 1</title>
+
+<link rel="stylesheet"
+href="part12.css">
+
+</head>
+
+<body>
+
+<h1>
+HOTEL
+</h1>
+
+<div class="card bossCard">
+
+<div class="monsterBox">
+
+<img
+id="monster"
+src="../assets/monster/raja.jpeg"
+alt="Monster"
+>
+
+<div class="hpBar">
+
+<div id="monsterHP"></div>
+
+</div>
+
+<p id="hpText">
+100%
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+🎲 SPIN WHEEL
+</h2>
+
+<h1 id="studentName">
+Tekan Spin
+</h1>
+
+<button onclick="spinWheel()">
+🎯 Acak Siswa
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>
+📚 HINT
+</h2>
+
+<p id="questionText">
+Comfortable,
+Check in,
+Clean,
+Facilities,
+Reservation,
+Expensive,
+beautiful,
+rating,
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🖼️ PICTURE DESCRIPTION</h2>
+
+<img
+id="questionImage"
+src="../assets/fotosoal/HOTEL.jpeg"
+style="
+width:350px;
+border-radius:20px;
+box-shadow:0 0 20px cyan;
+">
+
+<p id="questionText">
+Describe this picture!
+</p>
+
+</div>
+
+<div class="card">
+
+<button onclick="correctAnswerPart12()">
+✅ Jawaban Benar
+</button>
+
+<button onclick="wrongAnswerPart12()">
+❌ Jawaban Salah
+</button>
+
+<audio id="correctSound" src="../assets/audio/benar6.1.mp3"></audio>
+
+<audio id="wrongSound" src="../assets/audio/salah6.1.mp3"></audio>
+
+<p id="feedback">
+-
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+⭐ CLASS XP
+</h2>
+
+<h1 id="classXP">
+0
+</h1>
+
+</div>
+
+<button
+id="nextLevelBtn"
+onclick="nextLevelPart13()"
+style="display:none;">
+    
+🚀 NEXT LEVEL
+
+</button>
+
+<script src="../assets/java.js"></script>
+
+<div id="popup"></div>
+
+</body>
+
+</html>

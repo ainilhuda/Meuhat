@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEVEL 4 SLIDE 2</title>
+
+<link rel="stylesheet" href="part13.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎯 AIRPORT </h1>
+
+<div class="topBox">
+
+<div class="monsterBox">
+
+<img
+id="monster"
+src="../assets/fotosoal/HOTEL2.jpeg"
+alt="Monster">
+
+</div>
+
+<div class="questionBox">
+
+<h2 id="studentName">
+</h2>
+
+<div id="questionText">
+    Conversation at the Hotel
+    At the Front Desk
+    
+    <p>Receptionist: Good afternoon! Welcome to Grand Hotel. How can I help you?</p>
+    <p>Guest: Good afternoon! I have a reservation under the name (your name).</p>
+    <p>Receptionist: Let me check. Yes, (your name)! One deluxe room for two nights, is that right?</p>
+    <p>Guest: Yes, that's correct!</p>
+    <p>pReceptionist: Perfect! May I see your ID please?</p>
+    <p>Guest: Sure, here you go!</p>
+    <p>Receptionist: Thank you. Here is your key card. Your room is on the 5th floor, room 502.</p>
+    <p>Guest: Thank you! Does the room include breakfast?</p>
+    <p>Receptionist: Yes! Breakfast is served from 7 to 10 AM at the restaurant on the 2nd floor.</p>
+    <p>Guest: Great! Is there a swimming pool?</p>
+    <p>Receptionist: Yes, the pool is open from 8 AM to 9 PM on the 3rd floor.</p>
+    <p>Guest: Perfect! What time is check out?</p>
+    <p>Receptionist: Check out is at 12 noon. Do you need help with your luggage?</p>
+    <p>Guest: Yes please, that would be great!</p>
+    <p>Receptionist: I'll send someone right away. Enjoy your stay!</p> 
+    <p>Guest: Thank you so much!</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="speechResult"></div>
+
+<div class="bottom">
+
+<div id="feedback">
+
+Waiting...
+
+</div>
+<button onclick="correctAnswerPart13()">
+    ✅ Jawaban Benar
+    </button>
+    
+    <button onclick="wrongAnswerPart13()">
+    ❌ Jawaban Salah
+    </button>
+
+    <audio id="correctSound" src="../assets/audio/benar6.2.mp3"></audio>
+
+<audio id="wrongSound" src="../assets/audio/salah5.2.mp3"></audio>
+
+</div>
+
+<h2>
+
+⭐ XP :
+
+<span id="classXP">
+
+0
+
+</span>
+
+</h2>
+
+</div>
+<button
+id="finishBtn"
+onclick="finishGame()">
+
+🏆 FINISH
+
+</button><script src="../assets/java.js"></script>
+
+</body>
+
+</html>
